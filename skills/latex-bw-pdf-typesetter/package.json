@@ -1,0 +1,10 @@
+{
+  "name": "latex-bw-pdf-typesetter",
+  "version": "1.0.0",
+  "description": "Markdown + KaTeX to publication-grade black-and-white LaTeX-style A4 PDF typesetter skill",
+  "private": true,
+  "dependencies": {
+    "katex": "^0.16.21",
+    "marked": "^15.0.0"
+  }
+}
